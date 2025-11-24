@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Moto Gallery</title>
+    <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
     <main class="container">
@@ -20,8 +21,9 @@
         </nav>
 
         <section class="moto-gallery">
-            <input class="search-bar" type="text" placeholder="Search motorcycles...">
-
+            <div class="search-bar">
+                <input type="text" placeholder="Search motorcycles...">
+            </div>
             <div class="categories">
                 <div>
                     <p>All Types</p>
@@ -41,30 +43,40 @@
             </div>
 
             <article class="moto-list">
-                <div>
+                <div class="moto-item">
                     <img src="img/Yamaha-YZF-R3-2025-8.jpg" alt="Motorcycle 1" width="100">
-                    <h2>Yamaha YZF-R3</h2>
-                    <p>Price: $5,299</p>
+                    <div class="moto-details">
+                        <h2>Yamaha YZF-R3</h2>
+                        <p>Price: $5,299</p>
+                    </div>
                 </div>
-                <div>
+                <div class="moto-item">
                     <img src="moto2.jpg" alt="Motorcycle 2">
-                    <h2>Honda CBR500R</h2>
-                    <p>Price: $6,999</p>
+                    <div class="moto-details">
+                        <h2>Honda CBR500R</h2>
+                        <p>Price: $6,999</p>
+                    </div>
                 </div>
-                <div>
+                <div class="moto-item">
                     <img src="moto3.jpg" alt="Motorcycle 3">
-                    <h2>Kawasaki Ninja 400</h2>
-                    <p>Price: $5,199</p>
+                    <div class="moto-details">
+                        <h2>Kawasaki Ninja 400</h2>
+                        <p>Price: $5,199</p>
+                    </div>
                 </div>
-                <div>
+                <div class="moto-item">
                     <img src="moto4.jpg" alt="Motorcycle 4">
-                    <h2>Suzuki GSX250R</h2>
-                    <p>Price: $4,599</p>
+                    <div class="moto-details">
+                        <h2>Suzuki GSX250R</h2>
+                        <p>Price: $4,599</p>
+                    </div>
                 </div>
-                <div>
+                <div class="moto-item">
                     <img src="moto5.jpg" alt="Motorcycle 5">
-                    <h2>Ducati Panigale V2</h2>
-                    <p>Price: $16,495</p>
+                    <div class="moto-details">
+                        <h2>Ducati Panigale V2</h2>
+                        <p>Price: $16,495</p>
+                    </div>
                 </div>
             </article>
         </section>
